@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KICKOFF · The World of Football</title>
+<meta name="description" content="Live scores, fixtures, results, standings, players and clubs from football competitions around the world.">
+<meta property="og:title" content="KICKOFF · The World of Football">
+<meta property="og:description" content="Every match. Every goal. Every moment.">
+<meta name="theme-color" content="#B7F500">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%23B7F500'/%3E%3Cpath d='M13 10h6v11l11-11h8L25 24l14 14h-8L19 27v11h-6z' fill='%23171A18'/%3E%3Ccircle cx='37' cy='12' r='5.5' fill='%23FF642D'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+  try { var t = JSON.parse(localStorage.getItem('kf_theme')) || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#/" aria-label="KICKOFF home">
+    <svg viewBox="0 0 48 48" width="38" height="38" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#B7F500"/><path d="M13 10h6v11l11-11h8L25 24l14 14h-8L19 27v11h-6z" fill="#171A18"/><circle cx="37" cy="12" r="5.5" fill="#FF642D"/></svg>
+    <span>KICKOFF</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#/scores" data-nav="scores">Scores<b class="livepill" id="livePill" hidden>0</b></a>
+    <a href="#/competitions" data-nav="competition">Leagues</a>
+    <a href="#/stats" data-nav="stats">Stats</a>
+    <a href="#/favourites" data-nav="favourites">Favourites</a>
+  </nav>
+  <div class="tools">
+    <div class="search">
+      <input id="q" type="search" placeholder="Search players, clubs, leagues" autocomplete="off" aria-label="Search">
+      <div class="results" id="results" hidden></div>
+    </div>
+    <button class="theme" id="theme" aria-label="Switch light and dark mode" title="Light / dark">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    </button>
+  </div>
+</header>
+<main id="app"></main>
+<footer class="foot">
+  <div><b>KICKOFF</b> · The world of football</div>
+  <div>Match data from football-data.org. Club crests and flags belong to their owners.</div>
+  <a href="#/status">System status</a>
+</footer>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<noscript>KICKOFF needs JavaScript to show live data.</noscript>
+<script src="/app.js"></script>
+</body>
+</html>
